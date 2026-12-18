@@ -50,7 +50,7 @@ for stem, link in job["download_urls"].items():
 
 ## Pricing
 
-The free Basic plan includes 5,000 credits, no card required. For paid plans and pay-as-you-go, see [audiopod.ai/pricing](https://audiopod.ai/pricing).
+The free plan includes 1,000 credits a month with no card. Paid plans start at $20 a month, or pay as you go from $5 with no subscription. See [pricing](https://go2.gg/ap-ex-pricing).
 
 ## Links
 
